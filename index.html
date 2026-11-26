@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Parking Space Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Intelligent Parking Space Management System</h1>
+        <p>Find, book and manage your parking space easily.</p>
+        <button id="view-slots">View Parking Slots</button>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+            <h2>Parking Dashboard</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Slots</h3>
+                    <p id="total-count">12</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Available Slots</h3>
+                    <p id="available-count">8</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Occupied Slots</h3>
+                    <p id="occupied-count">4</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="parking-section">
+            <h2>Parking Slots</h2>
+
+            <p>
+                <span class="legend available-legend"></span> Available
+                <span class="legend occupied-legend"></span> Occupied
+            </p>
+
+            <div class="parking-container">
+                <div class="slot available" data-slot="1">Slot 1</div>
+                <div class="slot available" data-slot="2">Slot 2</div>
+                <div class="slot available" data-slot="3">Slot 3</div>
+                <div class="slot available" data-slot="4">Slot 4</div>
+                <div class="slot available" data-slot="5">Slot 5</div>
+                <div class="slot available" data-slot="6">Slot 6</div>
+                <div class="slot available" data-slot="7">Slot 7</div>
+                <div class="slot available" data-slot="8">Slot 8</div>
+                <div class="slot occupied" data-slot="9">Slot 9</div>
+                <div class="slot occupied" data-slot="10">Slot 10</div>
+                <div class="slot occupied" data-slot="11">Slot 11</div>
+                <div class="slot occupied" data-slot="12">Slot 12</div>
+            </div>
+        </section>
+
+        <section class="booking-section">
+            <h2>Book Your Parking Slot</h2>
+
+            <p>Selected Slot: <strong id="selected-slot">None</strong></p>
+
+            <label for="user-name">Your Name</label>
+            <input type="text" id="user-name" placeholder="Enter your name">
+
+            <label for="vehicle-number">Vehicle Number</label>
+            <input type="text" id="vehicle-number" placeholder="Enter vehicle number">
+
+            <div class="booking-buttons">
+                <button id="book-button">Book Slot</button>
+                <button id="cancel-button">Cancel Booking</button>
+            </div>
+
+            <p id="booking-message"></p>
+        </section>
+
+        <section class="history-section">
+            <h2>Booking History</h2>
+
+            
+<table>
+    <thead>
+        <tr>
+            <th>Slot</th>
+            <th>Name</th>
+            <th>Vehicle Number</th>
+            <th>Booking Date</th>
+            <th>Status</th>
+            <th>Action Time</th>
+        </tr>
+    </thead>
+
+    <tbody id="history-body">
+    </tbody>
+</table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Intelligent Parking Space Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

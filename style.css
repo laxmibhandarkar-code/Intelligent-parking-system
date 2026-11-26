@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+header {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #123b70;
+    margin-bottom: 18px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+button {
+    background-color: #123b70;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #2563a6;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: #eaf2ff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.stat-card h3 {
+    color: #334155;
+    font-size: 16px;
+}
+
+.stat-card p {
+    color: #123b70;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.parking-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.slot {
+    color: white;
+    padding: 25px 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.slot:hover {
+    transform: scale(1.04);
+}
+
+.available {
+    background-color: #16a34a;
+}
+
+.occupied {
+    background-color: #dc2626;
+}
+
+.legend {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-radius: 3px;
+    margin: 0 5px 0 12px;
+}
+
+.available-legend {
+    background-color: #16a34a;
+}
+
+.occupied-legend {
+    background-color: #dc2626;
+}
+
+.booking-section label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+.booking-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.booking-buttons {
+    margin-top: 15px;
+}
+
+#cancel-button {
+    background-color: #dc2626;
+}
+
+#cancel-button:hover {
+    background-color: #b91c1c;
+}
+
+#booking-message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #123b70;
+    color: white;
+}
+
+footer {
+    background-color: #123b70;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .parking-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px 4px;
+    }
+}
